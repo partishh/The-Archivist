@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+    /* Deepened for maximum legibility */
+    --primary: #5c441b;      /* Richer, darker gold-brown */
+    --secondary: #423a22;    /* Darker muted bronze */
+    --tertiary: #0f0d04;     /* Almost black - for crystal clear text */
+    --neutral: #f0ead8;
+    --line: #cdc2a3;         /* Darker line for better structural definition */
+}
+
+body {
+    background-color: var(--neutral);
+    color: var(--tertiary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.breadcrumb-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  font-size: 9px;
+  letter-spacing: 0.4em;
+  font-weight: 900;
+  font-family: 'Space Grotesk', sans-serif;
+  color: rgba(15, 13, 4, 0.6);
+  margin-bottom: 2.5rem;
+}
+.breadcrumb-link {
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.breadcrumb-link:hover {
+  color: var(--primary);
+}
+
+.breadcrumb-current {
+  color: var(--primary);
+}
+
+.breadcrumb-separator {
+  color: var(--line);
+  font-weight: 400;
+}
+
+.material-symbols-outlined {
+  font-size: 20px !important;
+  font-variation-settings: 'wght' 400, 'opsz' 24, 'FILL' 0; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

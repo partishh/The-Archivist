@@ -1,0 +1,22 @@
+export const KNOWLEDGE_MAP = [
+  { id: 'terminal', label: 'React', keywords: ['react', 'component', 'hook', 'state', 'props', 'frontend', 'mrinal', 'js', 'jsx', 'web dev', 'ui', 'rendering'] },
+  { id: 'code', label: 'DSA', keywords: ['dsa', 'algorithm', 'data structure', 'navdeep', 'utkarsh', 'binary search', 'sorting', 'array', 'linked list', 'complexity', 'fundamental dsa'] },
+  { id: 'analytics', label: 'Stats', keywords: ['prob', 'stats', 'probability', 'akansha', 'ayush', 'distribution', 'mean', 'median', 'variance', 'inference', 'data science'] },
+  { id: 'translate', label: 'English', keywords: ['english', 'literature', 'fiza', 'noor', 'prose', 'poetry', 'communication', 'verbal', 'grammar', 'writing'] },
+  { id: 'functions', label: 'Math', keywords: ['math', 'calculus', 'algebra', 'trig', 'geometry', 'matrix', 'vector', 'arithmetic', 'integration', 'derivative', 'jee math'] },
+  { id: 'science', label: 'Physics', keywords: ['physics', 'motion', 'energy', 'light', 'electricity', 'atom', 'thermo', 'quantum', 'jee physics', 'kinematics'] },
+  { id: 'experiment', label: 'Chemistry', keywords: ['chem', 'acid', 'base', 'reaction', 'organic', 'inorganic', 'periodic', 'molecule', 'bond', 'jee chemistry'] },
+  { id: 'biotech', label: 'Biology', keywords: ['bio', 'cell', 'plant', 'animal', 'dna', 'genetics', 'evolution', 'neet', 'botany', 'zoology'] },
+  { id: 'room', label: 'Classroom', keywords: ['class a', 'class b1', 'class c', '1st floor', '2nd floor', 'lecture hall', 'classroom'] },
+  { id: 'restaurant', label: 'Lunch', keywords: ['lunch', 'break', 'food', 'cafeteria', 'mess', 'dining', 'meal'] },
+  { id: 'account_balance', label: 'Accounts', keywords: ['account', 'ledger', 'audit', 'balance sheet', 'tax', 'debit', 'credit', 'commerce'] },
+  { id: 'trending_up', label: 'Economics', keywords: ['eco', 'market', 'demand', 'gdp', 'inflation', 'micro', 'macro', 'fiscal'] },
+  { id: 'business', label: 'Business', keywords: ['business', 'management', 'marketing', 'enterprise', 'entrepreneurship'] },
+  { id: 'public', label: 'Civics', keywords: ['civic', 'polity', 'constitution', 'rights', 'government', 'political science'] },
+  { id: 'map', label: 'Geography', keywords: ['geo', 'map', 'earth', 'climate', 'resources', 'topography'] },
+  { id: 'psychology', label: 'Psychology', keywords: ['psych', 'mind', 'behavior', 'cognition', 'emotion', 'sociology'] },
+  { id: 'gavel', label: 'Legal', keywords: ['legal', 'law', 'statute', 'court', 'trial', 'justice', 'advocate'] },
+  { id: 'smart_toy', label: 'AI/IT', keywords: ['ai', 'it', 'computer application', 'informatics', 'automation', 'machine learning'] },
+  { id: 'palette', label: 'Fine Arts', keywords: ['art', 'paint', 'draw', 'design', 'creative', 'fashion'] },
+  { id: 'fitness_center', label: 'P.E.', keywords: ['physical education', 'gym', 'sport', 'yoga', 'training', 'health'] }
+];
