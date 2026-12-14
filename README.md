@@ -2,7 +2,7 @@
 
 > A personal study archive and spaced-revision workspace featuring subject tracking, clause-level mastery, task management, and an AI study assistant.
 
-**Repository:** https://github.com/PartishThero/The-Archivist
+**Repository:** https://github.com/partishh/The-Archivist
 
 ---
 
